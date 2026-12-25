@@ -210,4 +210,4 @@ See the [detailed architecture documentation](docs/architecture.md) for the comp
 
 ### Architecture Overview
 
-![Dependency Breakage Guardian Architecture](docs/architecture.png)
+See the [architecture documentation](docs/architecture.md) for the Mermaid component diagram, system design, and end-to-end analysis flow.
