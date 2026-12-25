@@ -198,3 +198,16 @@ Compare package versions and inspect the deterministic analysis pipeline, eviden
 View detected dependency changes, deterministic risk, retrieved evidence, AI assessment, and recommended next steps.
 
 ![Final Analysis Report](docs/screenshots/final-result.png)
+
+
+## System Architecture
+
+Dependency Breakage Guardian follows a layered architecture combining deterministic dependency analysis, evidence retrieval, and AI-assisted interpretation.
+
+The deterministic engine is the source of truth. RAG provides supporting release context, while the AI layer explains findings without overriding deterministic risk assessments.
+
+See the [detailed architecture documentation](docs/architecture.md) for the component diagram and end-to-end analysis flow.
+
+### Architecture Overview
+
+![Dependency Breakage Guardian Architecture](docs/architecture.png)
