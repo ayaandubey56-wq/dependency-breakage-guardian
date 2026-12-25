@@ -24,5 +24,4 @@ services:
 
 volumes:
   postgres_data:
-    external: true
     name: dependency-breakage-guardian_postgres_data
