@@ -170,3 +170,31 @@ The manifest upload currently inventories dependencies; it does not automaticall
 - Do not expose PostgreSQL's port publicly.
 - Treat release-note content as untrusted input; the AI prompt explicitly constrains its role.
 - Review generated recommendations before applying dependency changes.
+
+
+## Application Screenshots
+
+### Dashboard
+Overview of tracked projects, release analysis activity, and system health.
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Project Management
+Organize dependency manifests and repository context across projects.
+
+![Projects](docs/screenshots/project.png)
+
+### Manifest Explorer
+Upload and inspect supported dependency manifests, including `requirements.txt`, `pyproject.toml`, and `package.json`.
+
+![Manifest Explorer](docs/screenshots/manifest.png)
+
+### Release Analysis
+Compare package versions and inspect the deterministic analysis pipeline, evidence retrieval, and AI interpretation.
+
+![Release Analysis](docs/screenshots/release-analysis.png)
+
+### Analysis Report
+View detected dependency changes, deterministic risk, retrieved evidence, AI assessment, and recommended next steps.
+
+![Final Analysis Report](docs/screenshots/final-result.png)
